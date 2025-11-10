@@ -1,0 +1,54 @@
+{
+  "pipeline_version": "1.0",
+  "execution_date": "2025-11-08T13:51:04.932511",
+  "transformations": [
+    {
+      "layer": "bronze",
+      "mes": "202507",
+      "records": 124007,
+      "timestamp": "2025-11-08T13:51:52.839379"
+    },
+    {
+      "layer": "bronze",
+      "mes": "202508",
+      "records": 108131,
+      "timestamp": "2025-11-08T13:52:31.669066"
+    },
+    {
+      "layer": "bronze",
+      "mes": "202509",
+      "records": 121426,
+      "timestamp": "2025-11-08T13:53:10.433510"
+    },
+    {
+      "layer": "silver",
+      "mes": "202507",
+      "records_in": 124007,
+      "records_out": 124007,
+      "records_removed": 0,
+      "removal_rate": "0.00%"
+    },
+    {
+      "layer": "silver",
+      "mes": "202508",
+      "records_in": 108131,
+      "records_out": 108131,
+      "records_removed": 0,
+      "removal_rate": "0.00%"
+    },
+    {
+      "layer": "silver",
+      "mes": "202509",
+      "records_in": 121426,
+      "records_out": 121426,
+      "records_removed": 0,
+      "removal_rate": "0.00%"
+    },
+    {
+      "layer": "gold",
+      "meses_procesados": 3,
+      "tablas_creadas": 5,
+      "total_records": 353564
+    }
+  ]
+}
